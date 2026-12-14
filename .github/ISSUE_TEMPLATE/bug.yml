@@ -1,0 +1,49 @@
+name: Chyba / Bug
+description: Program sa správa inak, ako by mal. / Something does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ďakujem za nahlásenie! Čím presnejší popis, tým rýchlejšie sa chyba dá opraviť.
+        Thank you for the report! You can write in Slovak, Czech, English or German.
+  - type: textarea
+    id: what
+    attributes:
+      label: Čo sa stalo? / What happened?
+      description: Čo ste robili a čo sa stalo. / What you did and what happened.
+      placeholder: "1. Otvoril som ukážku …  2. Klikol som na …  3. …"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Čo ste očakávali? / What did you expect?
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Kde používate EleCircuit? / Where do you use EleCircuit?
+      options:
+        - Windows – Microsoft Store
+        - Windows – EleCircuit.exe
+        - iPad (webová verzia / web app)
+        - Mac (webová verzia / web app)
+        - Iný prehliadač / Other browser
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Verzia programu a systému / App and system version
+      description: Napr. EleCircuit 1.4.2, Windows 11 alebo iPadOS 18. / e.g. EleCircuit 1.4.2, Windows 11 or iPadOS 18.
+    validations:
+      required: false
+  - type: textarea
+    id: files
+    attributes:
+      label: Snímka obrazovky alebo súbor obvodu / Screenshot or circuit file
+      description: Obrázok alebo súbor .ecir môžete sem pretiahnuť (súbor .ecir najprv zabaľte do .zip). / Drag an image or a zipped .ecir file here.
+    validations:
+      required: false

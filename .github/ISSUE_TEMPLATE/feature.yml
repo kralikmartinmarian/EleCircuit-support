@@ -1,0 +1,18 @@
+name: Návrh na vylepšenie / Feature request
+description: Nápad na novú súčiastku, funkciu alebo zlepšenie. / An idea for a new component, feature or improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Čo by ste chceli? / What would you like?
+      description: Opíšte nápad a na čo by ste ho použili (napr. na hodine elektrotechniky). / Describe the idea and what you would use it for.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Ďalšie informácie / Additional information
+      description: Obrázok, schéma alebo odkaz. / An image, a schematic or a link.
+    validations:
+      required: false
